@@ -1,0 +1,26 @@
+LICENSE OF THE 3D MODEL
+NVAN A320 Paint Kit, folder "3d"
+
+Copyright (c) 2026 NVAN SIMULATION SL. All rights reserved.
+
+This license covers the 3D model of the aircraft and the files made from it: a320-paint.blend, a320-paint.fbx,
+a320-paint.glb and the pictures in "details" and "mesh-maps" ("the Model").
+
+You may, free of charge:
+  - use the Model to paint liveries for the NVAN A320 Professional, for yourself or for others, paid or not;
+  - publish pictures and videos of your liveries that show the Model.
+
+You may not:
+  - redistribute, sell, rent or share the Model, changed or not, alone or inside something else. Give people the address of
+    this kit instead;
+  - use the Model, or parts of it, in any other product: another aircraft, simulator, game, app, 3D print or 3D library;
+  - convert it for any other use than painting these liveries, or use it to make another 3D model;
+  - use it to train or feed a system that makes 3D models or pictures.
+
+Your liveries are yours. The finished pictures you paint, the folder with them and nvan-livery.json belong to you, and you may
+publish or sell them as you like, with the aircraft's own details (doors, joints, signs) that the kit puts on them. You are
+responsible for having the right to use the names, logos and designs you paint.
+
+The Model is provided "as is", without warranty of any kind. If you break this license, your right to use the Model ends.
+
+NVAN is not affiliated with or endorsed by Airbus. Aircraft names are used only to say what the Model is.

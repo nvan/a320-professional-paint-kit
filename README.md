@@ -1,6 +1,7 @@
 # NVAN A320 Paint Kit
 
-Paint your own livery for the NVAN A320 Professional. All you need is GIMP, Krita or Photoshop.
+Paint your own livery for the NVAN A320 Professional. All you need is GIMP, Krita or Photoshop, or Blender to
+[paint in 3D](#paint-in-3d).
 
 ![The numbered areas of the aircraft](aircraft.jpg)
 
@@ -26,3 +27,24 @@ We add the registration for you. If you painted it yourself, add `"registrationP
 
 No layers in your program? Paint on the pictures in `blank` instead. For a finished livery to look at or start from, open
 `example`.
+
+## Paint in 3D
+
+Paint straight on the aircraft with [Blender](https://www.blender.org), which is free. Lines run on from one part to the next.
+
+![The aircraft open in Blender](3d/blender.jpg)
+
+1. **Open `3d/a320-paint.blend`** and press the **play button** at the bottom. The tab `NVAN Livery` opens.
+2. **Paint** with the brush. Choose the engines and what the brush paints: the aircraft or its engines.
+3. **Add your title or logo**: `Add a picture`, move it in front of the aircraft, `Stamp`. It can do both sides at once.
+4. **Press `SAVE LIVERY`.** Your folder is ready in `3d`, with the livery's name.
+5. **Import that folder** in Systems, in the Liveries tab. Done!
+
+Your paint is kept in `3d/layers`. The wheel doors on the belly copy the paint next to them: keep one color there. Tested in
+Blender 5.2 LTS, 5.3 and 4.5 LTS; older ones cannot open the file.
+
+**Another 3D program?** Use `3d/a320-paint.fbx`: one material per PNG, with the same name. In Substance 3D Painter, start from
+the pictures in `blank`; the maps in `3d/mesh-maps` have the names it looks for. Put `3d/details` on top before you export.
+We have not tested it there.
+
+The 3D model is only for painting liveries for this aircraft: see [its license](3d/LICENSE.txt). Your liveries are yours.
