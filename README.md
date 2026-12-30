@@ -21,9 +21,13 @@ Paint your own livery for the NVAN A320 Professional. All you need is GIMP, Krit
 5. **In Systems, open the Liveries tab** and import your folder, or a .zip of it. Done!
 
 Paint only the files you want: the rest keeps the NVAN look. The engines have a file per type: `a320_engines_cfm` and
-`a320_engines_iae` for the A320, `a320_engines_leap` for the A320neo. Your livery appears on the ones you paint.
+`a320_engines_iae` for the A320, `a320_engines_leap` (CFM LEAP) and `a320_engines_pw` (Pratt & Whitney)
+for the A320neo. Your livery appears on the ones you paint.
 
 We add the registration for you. If you painted it yourself, add `"registrationPaint": "painted"` to the file.
+
+The A320neo has a **black window surround** around the cockpit, where the dashed violet line is in `a320_fuselage`. Your paint covers it. To keep it, show
+the layer `BLACK WINDOW SURROUND` before you export, or tick it in Blender. The A320 never has it: make one livery for each.
 
 The A320 flies with wingtip fences or with sharklets: paint both, they are in `a320_wings`, and your livery fits every aircraft.
 
@@ -52,7 +56,7 @@ The gear doors have their own places, numbers 20, 23 and 24: what you paint ther
 Your paint is kept in `3d/layers`. Tested in Blender 5.2 LTS, 5.3 and 4.5 LTS; older ones cannot open the file.
 
 **Another 3D program?** Use `3d/a320-paint.fbx`: one material per PNG, with the same name. In Substance 3D Painter, start from
-the pictures in `blank`; the maps in `3d/mesh-maps` have the names it looks for. Put `3d/details` on top before you export.
+the pictures in `blank`; the maps in `3d/mesh-maps` have the names it looks for. Put `3d/details` on top before you export; `a320_fuselage_surround.png` there is the black window surround, only if you want it.
 We have not tested it there.
 
 The 3D model is only for painting liveries for this aircraft: see [its license](3d/LICENSE.txt). Your liveries are yours.
