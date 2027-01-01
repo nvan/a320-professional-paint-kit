@@ -1,6 +1,6 @@
 # NVAN A320 Paint Kit
 
-Paint your own livery for the NVAN A320 Professional. All you need is GIMP, Krita or Photoshop, or Blender to
+Paint your own livery for the A320ceo and the A320neo of NVAN A320 Professional. All you need is GIMP, Krita or Photoshop, or Blender to
 [paint in 3D](#paint-in-3d).
 
 ![The numbered areas of the aircraft](aircraft.jpg)
@@ -29,7 +29,7 @@ We add the registration for you. If you painted it yourself, add `"registrationP
 The A320neo has a **black window surround** around the cockpit, where the dashed violet line is in `a320_fuselage`. Your paint covers it. To keep it, show
 the layer `BLACK WINDOW SURROUND` before you export, or tick it in Blender. The A320 never has it: make one livery for each.
 
-The A320 flies with wingtip fences or with sharklets: paint both, they are in `a320_wings`, and your livery fits every aircraft.
+The A320 flies with wingtip fences or with sharklets: paint both, they are in `a320_wings`, and your livery fits every A320. It is not offered on the A319 or the A321.
 
 The red hazard marking on the engines now comes with the aircraft, and so do the oil and access doors of the engine cowls with their latches and texts. If you painted any of these, remove your own.
 
